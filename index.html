@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechFest &amp; Innovation Summit — Event Registration</title>
+</head>
+<body>
+  <header>
+    <h1>Annual TechFest &amp; Innovation Summit</h1>
+    <p>
+      Join fellow students for coding sprints, robotics showcases, technical talks, and creative workshops at the
+      School of Computer Science and Engineering. Register below to reserve your spot.
+    </p>
+  </header>
+
+  <main>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Participant Details</legend>
+
+        <div>
+          <label for="full-name">Full Name:</label><br />
+          <input type="text" id="full-name" name="fullName" placeholder="Enter your full name" required />
+        </div>
+        <br />
+
+        <div>
+          <label for="email">Email Address:</label><br />
+          <input type="email" id="email" name="email" placeholder="name@example.com" required />
+        </div>
+        <br />
+
+        <div>
+          <label for="phone">Phone Number:</label><br />
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            pattern="[0-9]{10}"
+            placeholder="10-digit mobile number"
+            required
+          />
+        </div>
+        <br />
+
+        <div>
+          <label for="dob">Date of Birth:</label><br />
+          <input type="date" id="dob" name="dob" required />
+        </div>
+      </fieldset>
+      <br />
+
+      <fieldset>
+        <legend>Event Category &amp; Participation Mode</legend>
+
+        <div>
+          <label for="category">Select Event Category:</label><br />
+          <select id="category" name="category" required>
+            <option value="" disabled selected>-- Choose a category --</option>
+            <option value="hackathon">Hackathon &amp; Coding</option>
+            <option value="workshop">Technical Workshop</option>
+            <option value="paper-presentation">Project &amp; Paper Presentation</option>
+            <option value="quiz-gaming">Tech Quiz &amp; E-Sports</option>
+          </select>
+        </div>
+        <br />
+
+        <div>
+          <span>Participation Type:</span><br />
+          <input type="radio" id="mode-solo" name="participationMode" value="solo" required />
+          <label for="mode-solo">Solo Participant</label><br />
+
+          <input type="radio" id="mode-team" name="participationMode" value="team" />
+          <label for="mode-team">Team Representative</label>
+        </div>
+      </fieldset>
+      <br />
+
+      <div>
+        <input type="checkbox" id="terms" name="terms" required />
+        <label for="terms">I agree to the event rules, code of conduct, and terms and conditions.</label>
+      </div>
+      <br />
+
+      <div>
+        <button type="submit">Submit Registration</button>
+        <button type="reset">Reset Form</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
